@@ -462,6 +462,7 @@ The Compose file intentionally runs one application container because SQLite is 
 - [Milestone 1 Code Walkthrough](https://drive.google.com/file/d/1Y2-yKbf_UhXS4FvupyvaxS4RJLb5fqzu/view?usp=sharing)
 - [Milestone 2 Code Walkthrough](https://drive.google.com/file/d/1jkBewytTw-SWNfrBJBJ4uk2ip1qgbB_o/view?usp=sharing)
 - [Milestone 3 Code Walkthrough](https://drive.google.com/file/d/16Q5Al16HgcAjo2p-4_qSfldPJHj-y6IJ/view?usp=sharing)
+- [Final Video Demo](https://drive.google.com/file/d/10474t5S25i7eu8YEqp-HCu8SoLFdl51_/view?usp=sharing)
 
 ## Milestone 4 - Enterprise AI
 
@@ -473,7 +474,7 @@ PowerShell:
 
 ```powershell
 $env:GEMINI_API_KEY = "paste-your-Google-AI-Studio-key-here"
-$env:GEMINI_MODEL = "gemini-2.5-flash"
+$env:GEMINI_MODEL = "gemini-3.5-flash-lite"
 $env:SPRING_PROFILES_ACTIVE = "ai"
 mvn spring-boot:run
 ```
@@ -499,4 +500,4 @@ Example chat request:
 
 The assistant first presents a booking summary. The user must explicitly confirm before the tool calls the existing transactional `BookingService`. The same guard applies to cancellation. The scheduled reminder job runs according to `AI_REMINDER_CRON` and sends an outbound notification after Gemini creates the reminder text.
 
-The Milestone 4 walkthrough link will be added here after recording.
+The Milestone 4 walkthrough will not be available due to sickness.
