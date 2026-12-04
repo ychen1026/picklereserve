@@ -8,6 +8,7 @@ import edu.sjsu.cmpe172.picklereserve.service.AppointmentService;
 import edu.sjsu.cmpe172.picklereserve.service.BookingService;
 import edu.sjsu.cmpe172.picklereserve.service.SlotService;
 import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
@@ -20,6 +21,12 @@ class AgentBookingToolIntegrationTest {
     @Autowired BookingService booking;
     @Autowired PendingActionStore pending;
     @Autowired JdbcTemplate jdbc;
+
+    @BeforeEach
+    void resetBookingState() {
+        jdbc.update("DELETE FROM appointments");
+        jdbc.update("UPDATE availability_slots SET version=0,status='OPEN' WHERE id=1");
+    }
 
     @AfterEach
     void cleanAppointments() {
